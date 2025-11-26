@@ -1,0 +1,5 @@
+Create an HTML Page listing players with their positions 
+    Apply CSS to style the team layout with team colors 
+    Write javascript to show or hide player statistics
+    Write a PHP script that loads player data from MYSQL
+    Create an XML file describing match fixtures and format it using XSLT

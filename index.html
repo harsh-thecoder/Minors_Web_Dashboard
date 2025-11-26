@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Team Dashboard</title>
+    <meta name="description" content="League Dashboard featuring Thunder FC and Phoenix United teams with player rosters and fixtures.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-header">
+            <h1>⚽ League Dashboard</h1>
+            <p class="subtitle">Season 2024/25</p>
+        </div>
+
+        <div class="team-selector">
+            <button class="team-btn thunder active" onclick="switchTeam('thunder')">
+                ⚡ Thunder FC
+            </button>
+            <button class="team-btn phoenix" onclick="switchTeam('phoenix')">
+                🔥 Phoenix United
+            </button>
+        </div>
+
+        <!-- Thunder FC Team Section -->
+        <div id="thunder-section" class="team-section active">
+            <div class="team-header thunder">
+                <h2>⚡ Thunder FC</h2>
+                <p class="subtitle">Navy Blue & Gold</p>
+            </div>
+            <div class="team-grid" id="thunder-grid"></div>
+            <div class="fixtures-section thunder">
+                <h3>Upcoming Fixtures</h3>
+                <div id="thunder-fixtures"></div>
+            </div>
+        </div>
+
+        <!-- Phoenix United Team Section -->
+        <div id="phoenix-section" class="team-section">
+            <div class="team-header phoenix">
+                <h2>🔥 Phoenix United</h2>
+                <p class="subtitle">Crimson Red & Orange</p>
+            </div>
+            <div class="team-grid" id="phoenix-grid"></div>
+            <div class="fixtures-section phoenix">
+                <h3>Upcoming Fixtures</h3>
+                <div id="phoenix-fixtures"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
